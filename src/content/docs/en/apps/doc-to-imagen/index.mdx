@@ -1,0 +1,102 @@
+---
+title: DocToImagen — App
+description: Android application for converting PDF documents into high-quality images.
+---
+
+import { Card, CardGrid, Steps, Aside } from '@astrojs/starlight/components';
+
+## Overview
+
+DocToImagen is a lightweight and efficient Android application designed to convert PDF files and printable documents into high-resolution images. The application allows adjusting the pixels per inch (DPI) density and selecting the desired output format, processing each page of the document independently.
+
+## Key features
+
+<CardGrid>
+  <Card title="Share integration" icon="rocket">
+    Allows sending PDF documents directly from any external app (such as WhatsApp, email, or file managers) using Android's native share feature.
+  </Card>
+  <Card title="Integrated print service" icon="laptop">
+    Registers a system print service named DocToImagen Printer, enabling conversion to images from any app that supports the print action.
+  </Card>
+  <Card title="Native file picker" icon="document">
+    Includes a direct button to browse and import PDF files stored in the device's local or cloud storage.
+  </Card>
+  <Card title="Quality settings" icon="setting">
+    Supports resolutions of 150 DPI (standard), 300 DPI (high quality, default value), and 600 DPI (maximum sharpness), with output formats including lossless PNG and JPEG with 95% compression.
+  </Card>
+  <Card title="Local conversion history" icon="list-format">
+    Stores a local record of processed documents with access to a preview of the generated images and the option to manage the history.
+  </Card>
+</CardGrid>
+
+## Usage methods
+
+### Method 1: Share a file from another application
+
+<Steps>
+1. Open the PDF file in WhatsApp, email, or a file manager.
+2. Select the Share option in the context or application menu.
+3. Select DocToImagen within the Android app selector.
+4. Confirm the conversion to process the pages and save them as images.
+</Steps>
+
+### Method 2: Convert via the print service
+
+<Steps>
+1. Open the document or web page you want to convert in your usual viewer or browser.
+2. Access the options menu and select Print.
+3. Choose the printer named DocToImagen Printer from the list of available printers.
+4. Adjust the print settings (such as page size or resolution) and press the print button.
+5. The process will run in the background, and a notification will be displayed upon completion.
+</Steps>
+
+<Aside type="note">
+  Make sure the DocToImagen Printer print service is enabled in your Android system settings to display the printer in the print menu.
+</Aside>
+
+### Method 3: Select a file from within the application
+
+<Steps>
+1. Open the DocToImagen application.
+2. Press the Select file button located on the main screen.
+3. Choose the PDF file from the device storage using the native picker.
+4. The application will automatically start processing, displaying a progress bar.
+</Steps>
+
+## Storage logic and file naming
+
+Generated images are saved directly to the device's public storage within the dedicated directory:
+
+- Destination path: `Pictures/DocToImage/`
+
+### File naming pattern
+
+Each converted page is named following a strict convention:
+
+`[document_name]─#[counter].[ext]`
+
+For example, for a document named "Contract", the resulting files will be `Contract─#1.png`, `Contract─#2.png`, etc.
+
+### Incremental file control
+
+The application implements an automated system that checks `MediaStore` and the physical directory before saving each file. If previous images with the same base name already exist, it calculates the maximum existing counter and automatically increments its value. This guarantees that no previous file is accidentally overwritten.
+
+## Technologies used
+
+- **Kotlin:** Primary programming language of the application.
+- **Jetpack Compose and Material 3:** Modern, reactive user interface construction.
+- **Android PrintService API:** Creation of the virtual print service to capture documents from any app.
+- **Android PdfRenderer:** Fast native rendering of PDF pages to high-resolution Bitmaps (`Bitmap`).
+- **Room Database:** Local data persistence for the history of converted documents.
+
+## Current status
+
+- **Status:** Completed
+- **Version:** 1.0
+
+## Source code and generation
+
+The source code for this application is hosted on GitHub.
+
+- **Repository:** Private
+- **Generation:** The application was developed with assistance from Google AI Studio.
