@@ -49,10 +49,12 @@ export default defineConfig({
 							]
 						},
 						{
-							label: "Territorios",
+							label: "Territorios VO",
 							items: [
 								{ label: "Documentación", link: "/apps/territorios/" },
-								{ label: "Política de Privacidad", link: "/apps/territorios/privacidad/" }
+								{ label: "Política de Privacidad", link: "/apps/territorios/privacidad/" },
+								{ label: "Términos y Condiciones", link: "/apps/territorios/terminos/" },
+								{ label: "Licencias", link: "/apps/territorios/licencias/" }
 							]
 						}
 					]
