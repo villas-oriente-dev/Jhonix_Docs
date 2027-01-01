@@ -51,10 +51,10 @@ export default defineConfig({
 						{
 							label: "Territorios VO",
 							items: [
-								{ label: "Documentación", link: "/apps/territorios/" },
-								{ label: "Política de Privacidad", link: "/apps/territorios/privacidad/" },
-								{ label: "Términos y Condiciones", link: "/apps/territorios/terminos/" },
-								{ label: "Licencias", link: "/apps/territorios/licencias/" }
+								{ label: "Documentación", link: "/apps/territorios-vo/" },
+								{ label: "Política de Privacidad", link: "/apps/territorios-vo/politica-de-privacidad/" },
+								{ label: "Términos y Condiciones", link: "/apps/territorios-vo/terminos-y-condiciones/" },
+								{ label: "Licencias", link: "/apps/territorios-vo/licencias/" }
 							]
 						}
 					]

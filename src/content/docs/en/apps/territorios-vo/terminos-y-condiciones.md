@@ -11,7 +11,7 @@ description: Terms and Conditions of use for the Territorios VO app.
 
 These terms govern the use of the Territorios VO app, managed by Ignacio Ramírez Sánchez (the "Responsible Party"), residing in Mérida, Yucatán, Mexico. By using the app you accept them; by creating an account you expressly accept them by checking the corresponding box. If you do not agree, do not use the app.
 
-The processing of your data is explained in the [Privacy Policy](/apps/territorios/privacidad/).
+The processing of your data is explained in the [Privacy Policy](/apps/territorios-vo/politica-de-privacidad/).
 
 ---
 
@@ -70,7 +70,7 @@ Some features require internet. What you record offline will be sent once connec
 
 ## 8. Content and ownership
 
-You retain your rights over what you write and authorize its use within the app to operate and maintain the map, including anonymously after deleting your account. The app's proprietary design and code cannot be copied or distributed without authorization. Third-party components and data are governed by their [licenses](/apps/territorios/licencias/).
+You retain your rights over what you write and authorize its use within the app to operate and maintain the map, including anonymously after deleting your account. The app's proprietary design and code cannot be copied or distributed without authorization. Third-party components and data are governed by their [licenses](/apps/territorios-vo/licencias/).
 
 ---
 

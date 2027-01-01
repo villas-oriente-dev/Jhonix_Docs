@@ -11,7 +11,7 @@ description: Términos y Condiciones de uso de la app Territorios VO.
 
 Estos términos regulan el uso de la app Territorios VO, a cargo de Ignacio Ramírez Sánchez (el «Responsable»), con domicilio en Mérida, Yucatán, México. Al usar la app los aceptas; al crear una cuenta los aceptas expresamente marcando la casilla correspondiente. Si no estás de acuerdo, no uses la app.
 
-El tratamiento de tus datos se explica en la [Política de Privacidad](/apps/territorios/privacidad/).
+El tratamiento de tus datos se explica en la [Política de Privacidad](/apps/territorios-vo/politica-de-privacidad/).
 
 ---
 
@@ -70,7 +70,7 @@ Algunas funciones requieren internet. Lo que registres sin conexión se envía a
 
 ## 8. Contenido y propiedad
 
-Conservas tus derechos sobre lo que escribes y autorizas que se use dentro de la app para operar y mantener el mapa, incluso de forma anónima después de eliminar tu cuenta. El diseño y el código propios de la app no pueden copiarse ni distribuirse sin autorización. Los componentes y datos de terceros se rigen por sus [licencias](/apps/territorios/licencias/).
+Conservas tus derechos sobre lo que escribes y autorizas que se use dentro de la app para operar y mantener el mapa, incluso de forma anónima después de eliminar tu cuenta. El diseño y el código propios de la app no pueden copiarse ni distribuirse sin autorización. Los componentes y datos de terceros se rigen por sus [licencias](/apps/territorios-vo/licencias/).
 
 ---
 
